@@ -54,72 +54,35 @@ pip install colorama
 
 
 
-1. **Clone this repository:**
-
-&nbsp;                        git clone https://github.com/your-username/expense-tracker.git
-
-
+1. **Clone this repository:*
+- git clone https://github.com/your-username/expense-tracker.git
 
 **2. Navigate into the project folder:**
-
-&nbsp;                         cd expense-tracker
-
-
+-  cd expense-tracker
 
 **3. Install dependencies:**
-
-&nbsp;                       pip install colorama
-
-
+- pip install colorama
 
 **4. Run the program:**
-
-&nbsp;                 python main.py
-
-
-
+- python main.py
 
 
 \## **CSV FILE -**
-
    All expenses are stored in a **expenses\_tracker.csv** file in the same folder as main.py.
 
-&nbsp;  Each entry contains:
+ Each entry contains:
+- Date, Category, Amount + Currency  
 
-&nbsp;   - Date, Category, Amount + Currency
-
-&nbsp;  
-
-&nbsp;  Example: 
-
-&nbsp;   - 2025-08-09, Food, 250 ₹
-
-&nbsp;   - 2025-08-09, Transport, 100 USD
-
-
-
+Example: 
+ - 2025-08-09, Food, 250 ₹
+- 2025-08-09, Transport, 100 USD
 
 
 **## FUTURE DEPENDENCIES:**
-
-&nbsp;   
-
 * 📊 Add spending charts using Matplotlib
-
-
-
-* &nbsp;🖥️ Implement a UI 
-
-
-
+* 🖥️ Implement a UI 
 * 📄 Export data to PDF or Excel
-
-
-
 * 📅 Add monthly/weekly expense summaries
-
-
-
 * 🔍 Include filtering by category or date
 
 
